@@ -43,7 +43,6 @@ eliminar), tanto para los equipos como para los jugadores:
 <img width="1959" height="2046" alt="Delete" src="https://github.com/user-attachments/assets/e456a249-b0cc-4051-afdc-8ccbf32b6fe9" />
 
 
-_Captura sugerida: formulario para crear o editar un equipo, con la vista previa de la imagen._
 
 
 ## Ejecución
