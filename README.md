@@ -10,10 +10,6 @@ La aplicación permite llevar el registro de varios equipos y de los jugadores q
 forman parte de cada uno. Cada equipo se presenta con una imagen a modo de banner
 y cada jugador con su fotografía, de manera que la información resulte más visual.
 
-_Captura sugerida: pantalla principal con la lista de equipos y sus banners._
-
-![Lista de equipos](capturas/lista-equipos.png)
-
 ## Entidades
 
 En la aplicación participan dos entidades relacionadas entre sí:
@@ -26,10 +22,6 @@ En la aplicación participan dos entidades relacionadas entre sí:
 La relación es sencilla: un equipo agrupa a varios jugadores, y al eliminar un
 equipo se eliminan también todos sus jugadores.
 
-_Captura sugerida: detalle de un equipo con su banner y la lista de sus jugadores._
-
-![Detalle de un equipo](capturas/detalle-equipo.png)
-
 ## Operaciones
 
 La aplicación cubre las cuatro operaciones básicas (crear, consultar, editar y
@@ -37,19 +29,22 @@ eliminar), tanto para los equipos como para los jugadores:
 
 - **Consultar.** Al abrir la aplicación se muestra la lista de equipos, y al
   seleccionar uno se accede a su detalle junto con sus jugadores.
+<img width="1959" height="2046" alt="Read" src="https://github.com/user-attachments/assets/e225da67-7733-416a-bfb8-68ff65846413" />
+
 - **Crear.** Se pueden añadir nuevos equipos y, dentro de cada equipo, nuevos
   jugadores.
+<img width="1959" height="2046" alt="Create" src="https://github.com/user-attachments/assets/382a8a36-ea87-4594-8330-1b3c949ce040" />
+
 - **Editar.** Los equipos y los jugadores se pueden modificar en cualquier momento.
+<img width="1959" height="2046" alt="Update" src="https://github.com/user-attachments/assets/e36263fc-b10d-4719-b16e-245955a949e8" />
+
 - **Eliminar.** Se pueden borrar equipos y jugadores; al borrar un equipo se
   eliminan también sus jugadores.
+<img width="1959" height="2046" alt="Delete" src="https://github.com/user-attachments/assets/e456a249-b0cc-4051-afdc-8ccbf32b6fe9" />
+
 
 _Captura sugerida: formulario para crear o editar un equipo, con la vista previa de la imagen._
 
-![Formulario de equipo](capturas/formulario-equipo.png)
-
-_Captura sugerida: formulario para crear o editar un jugador._
-
-![Formulario de jugador](capturas/formulario-jugador.png)
 
 ## Ejecución
 
